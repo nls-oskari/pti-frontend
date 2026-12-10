@@ -3,7 +3,7 @@ Oskari.registerLocalization(
     "lang": "fi",
     "key": "coordinatetransformation",
     "value": {
-        "title": "Koordinaattimuunnos",
+        "title": "Koordinaatti\u00ADmuunnos",
         "tile": {
             "title": "Koordinaatti- muunnos"
         },

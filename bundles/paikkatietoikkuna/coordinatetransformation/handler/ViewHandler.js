@@ -57,7 +57,7 @@ class UIHandler extends StateHandler {
         const state = getInitialState();
         this.updateState(state);
         if (closeFlyout) {
-            this.instance.getFlyout().close();
+            this.instance.toggleFlyout(false);
         }
     }
 
